@@ -1,0 +1,23 @@
+# Secrets and local state — never commit these.
+.env
+.env.local
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
